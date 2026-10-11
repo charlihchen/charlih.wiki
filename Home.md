@@ -58,4 +58,4 @@ Solution: <html><a href="pages/dog/dog.md" target="_blank">Dog</a></html>
 Should be. The "img" will sorter URL.
 
 ### Q6: How to enable as developer for your GitHib account?
-### A6:
+### A6: https://docs.github.com/en/apps/maintaining-github-apps/activating-optional-features-for-github-apps
