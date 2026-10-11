@@ -2,5 +2,5 @@
 
 ## Q&A
 
-### Q1: How to enable as developter for your GitHib account?
+### Q1: How to enable as developer for your GitHib account?
 ### A1:
